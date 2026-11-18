@@ -350,5 +350,13 @@
     "license": "AGPL-3.0",
     "verified": "2026-10-18",
     "last_commit": "2026-04-05"
+  },
+  {
+    "repo": "CommsConnectgmbh/conduit-bridge",
+    "category": "cli",
+    "description": "Runs on your computer and lets you use installed Claude Code, Codex, or Antigravity from Conduit on mobile or web; a Conduit account and provider access are required, and provider charges may apply. (by the author)",
+    "license": "GPL-3.0-or-later",
+    "verified": "2026-11-18",
+    "last_commit": "2026-11-09"
   }
 ]
