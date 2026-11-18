@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add CommsConnectgmbh/conduit-bridge to the CLI list.
+
 ## 2026-10-18
 
 - First version: 44 verified repos in 9 categories.
