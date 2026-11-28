@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add Verboo Code to Terminal and CLI coding agents.
+
 ## 2026-10-18
 
 - First version: 44 verified repos in 9 categories.

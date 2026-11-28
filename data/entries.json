@@ -350,5 +350,13 @@
     "license": "AGPL-3.0",
     "verified": "2026-10-18",
     "last_commit": "2026-04-05"
+  },
+  {
+    "repo": "verbeux-ai/verboo-code-v2",
+    "category": "cli",
+    "description": "Desktop coding agent with a command-line launcher for its browser workspace, requiring Verboo sign-in and account model access (by the author).",
+    "license": "MIT",
+    "verified": "2026-11-28",
+    "last_commit": "2026-11-28"
   }
 ]
