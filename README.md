@@ -45,6 +45,7 @@ Agents that work in your repo from the terminal.
 - [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) ![stars](https://img.shields.io/github/stars/google-gemini/gemini-cli?style=flat&label=%E2%98%85) - Open-source AI agent that brings Gemini into your terminal. _(Apache-2.0)_
 - [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) ![stars](https://img.shields.io/github/stars/Kilo-Org/kilocode?style=flat&label=%E2%98%85) - Open-source AI coding agent for editors. _(MIT)_
 - [openai/codex](https://github.com/openai/codex) ![stars](https://img.shields.io/github/stars/openai/codex?style=flat&label=%E2%98%85) - Lightweight coding agent from OpenAI that runs in your terminal. _(Apache-2.0)_
+- [verbeux-ai/verboo-code-v2](https://github.com/verbeux-ai/verboo-code-v2) ![stars](https://img.shields.io/github/stars/verbeux-ai/verboo-code-v2?style=flat&label=%E2%98%85) - Desktop coding agent with a command-line launcher for its browser workspace, requiring Verboo sign-in and account model access (by the author). _(MIT)_
 
 ## Editor and IDE extensions
 
