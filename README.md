@@ -119,6 +119,7 @@ Run agent code safely.
 
 Reusable instructions for coding agents. Read them before you install.
 
+- [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) ![stars](https://img.shields.io/github/stars/DeadInternetStudios/100x-engineer-skill?style=flat&label=%E2%98%85) - Skill collection that plans coding work first, then checks it with tests and formal verification before calling it done (by the author). _(MIT)_
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) ![stars](https://img.shields.io/github/stars/modelcontextprotocol/servers?style=flat&label=%E2%98%85) - Reference collection of Model Context Protocol servers. _(check repo)_
 - [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) ![stars](https://img.shields.io/github/stars/PatrickJS/awesome-cursorrules?style=flat&label=%E2%98%85) - Collection of rules files for Cursor. _(CC0-1.0)_
 

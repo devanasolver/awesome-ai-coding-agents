@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added DeadInternetStudios/100x-engineer-skill (skills).
+
 ## 2026-10-18
 
 - First version: 44 verified repos in 9 categories.

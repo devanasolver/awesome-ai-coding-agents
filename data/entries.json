@@ -350,5 +350,13 @@
     "license": "AGPL-3.0",
     "verified": "2026-10-18",
     "last_commit": "2026-04-05"
+  },
+  {
+    "repo": "DeadInternetStudios/100x-engineer-skill",
+    "category": "skills",
+    "description": "Skill collection that plans coding work first, then checks it with tests and formal verification before calling it done (by the author).",
+    "license": "MIT",
+    "verified": "2026-11-28",
+    "last_commit": "2026-11-28"
   }
 ]
