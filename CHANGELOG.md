@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add progon to Testing and QA with AI.
+
 ## 2026-10-18
 
 - First version: 44 verified repos in 9 categories.
