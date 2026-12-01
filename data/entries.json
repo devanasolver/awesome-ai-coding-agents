@@ -350,5 +350,13 @@
     "license": "AGPL-3.0",
     "verified": "2026-10-18",
     "last_commit": "2026-04-05"
+  },
+  {
+    "repo": "rebaseandpanic/progon",
+    "category": "test",
+    "description": "Runs existing tests on shared VMs with one command and gives AI coding agents concise failure summaries to save context tokens (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-01",
+    "last_commit": "2026-12-01"
   }
 ]
