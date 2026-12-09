@@ -62,6 +62,7 @@ Agents that take an issue to a pull request.
 
 - [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) ![stars](https://img.shields.io/github/stars/FoundationAgents/MetaGPT?style=flat&label=%E2%98%85) - Multi-agent framework that plays software company roles. _(MIT)_
 - [FoundationAgents/MetaGPT](https://github.com/FoundationAgents/MetaGPT) ![stars](https://img.shields.io/github/stars/FoundationAgents/MetaGPT?style=flat&label=%E2%98%85) - Multi-agent framework that plays software company roles. _(MIT)_
+- [integry/propr](https://github.com/integry/propr) ![stars](https://img.shields.io/github/stars/integry/propr?style=flat&label=%E2%98%85) - Runs coding agents in parallel in separate Docker containers and Git worktrees and turns labeled GitHub issues into pull requests; uses your configured AI credentials (by the author). _(Apache-2.0)_
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) ![stars](https://img.shields.io/github/stars/OpenHands/OpenHands?style=flat&label=%E2%98%85) - Platform for AI software development agents. _(MIT)_
 - [Pythagora-io/gpt-pilot](https://github.com/Pythagora-io/gpt-pilot) ![stars](https://img.shields.io/github/stars/Pythagora-io/gpt-pilot?style=flat&label=%E2%98%85) - Developer agent that builds apps step by step with you. _(check repo)_
 - [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) ![stars](https://img.shields.io/github/stars/SWE-agent/mini-swe-agent?style=flat&label=%E2%98%85) - Minimal agent that solves software issues in 100 lines. _(MIT)_

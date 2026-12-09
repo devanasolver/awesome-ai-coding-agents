@@ -350,5 +350,13 @@
     "license": "AGPL-3.0",
     "verified": "2026-10-18",
     "last_commit": "2026-04-05"
+  },
+  {
+    "repo": "integry/propr",
+    "category": "autonomous",
+    "description": "Runs coding agents in parallel in separate Docker containers and Git worktrees and turns labeled GitHub issues into pull requests; uses your configured AI credentials (by the author).",
+    "license": "Apache-2.0",
+    "verified": "2026-12-09",
+    "last_commit": "2026-12-09"
   }
 ]
