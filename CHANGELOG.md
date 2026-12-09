@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added integry/propr to autonomous software engineers.
+
 ## 2026-10-18
 
 - First version: 44 verified repos in 9 categories.
