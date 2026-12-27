@@ -350,5 +350,13 @@
     "license": "AGPL-3.0",
     "verified": "2026-10-18",
     "last_commit": "2026-04-05"
+  },
+  {
+    "repo": "pnetcloud/plex-ai",
+    "category": "skills",
+    "description": "Configures coding agents with role-based model profiles and validates task handoffs. Uses the selected host client for model access (by the author).",
+    "license": "MIT",
+    "verified": "2026-12-27",
+    "last_commit": "2026-12-27"
   }
 ]
