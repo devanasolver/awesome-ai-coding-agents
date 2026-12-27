@@ -121,6 +121,7 @@ Reusable instructions for coding agents. Read them before you install.
 
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) ![stars](https://img.shields.io/github/stars/modelcontextprotocol/servers?style=flat&label=%E2%98%85) - Reference collection of Model Context Protocol servers. _(check repo)_
 - [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) ![stars](https://img.shields.io/github/stars/PatrickJS/awesome-cursorrules?style=flat&label=%E2%98%85) - Collection of rules files for Cursor. _(CC0-1.0)_
+- [pnetcloud/plex-ai](https://github.com/pnetcloud/plex-ai) ![stars](https://img.shields.io/github/stars/pnetcloud/plex-ai?style=flat&label=%E2%98%85) - Configures coding agents with role-based model profiles and validates task handoffs. Uses the selected host client for model access (by the author). _(MIT)_
 
 ## How to choose
 
