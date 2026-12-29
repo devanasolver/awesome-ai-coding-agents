@@ -350,5 +350,13 @@
     "license": "AGPL-3.0",
     "verified": "2026-10-18",
     "last_commit": "2026-04-05"
+  },
+  {
+    "repo": "tmulab/cellular-mode",
+    "category": "skills",
+    "description": "Agent-assisted development using bounded work contracts, Markdown state, and verification gates (by the author).",
+    "license": "Apache-2.0",
+    "verified": "2026-12-29",
+    "last_commit": "2026-10-25"
   }
 ]

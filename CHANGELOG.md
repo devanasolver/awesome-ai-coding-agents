@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add tmulab/cellular-mode to Skills, rules and prompts.
+
 ## 2026-10-18
 
 - First version: 44 verified repos in 9 categories.
